@@ -8,7 +8,7 @@ Two versions: ducted fan (EDF) or propeller.**
 [![Plans](https://img.shields.io/badge/plans-DXF-e5484d)](plans/)
 [![3D part](https://img.shields.io/badge/3D%20part-STL-f0883e)](3d/edf-mount.stl)
 [![Board cost](https://img.shields.io/badge/board%20cost-%C2%A53-2ea44f)](#at-a-glance)
-[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -63,4 +63,4 @@ The drawings are plain DXF in millimetres and open in any laser-cutter software,
 
 ## License
 
-[CC BY-NC-SA 4.0](LICENSE): build it, modify it and share it, with credit, not for commercial use, and under the same license.
+The original plans, models, photos and documentation in this repository are licensed under [AGPL-3.0](LICENSE).

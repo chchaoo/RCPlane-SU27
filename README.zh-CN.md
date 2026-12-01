@@ -8,7 +8,7 @@
 [![图纸](https://img.shields.io/badge/plans-DXF-e5484d)](plans/)
 [![3D 打印件](https://img.shields.io/badge/3D%20part-STL-f0883e)](3d/edf-mount.stl)
 [![板材成本](https://img.shields.io/badge/board%20cost-%C2%A53-2ea44f)](#基本参数)
-[![许可证](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+[![许可证](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
 [English](README.md) · **简体中文**
 
@@ -63,4 +63,4 @@ https://github.com/ChengI-Chao/su27-kt-board-rc-plane/assets/166147704/855fd93b-
 
 ## 许可证
 
-[CC BY-NC-SA 4.0](LICENSE)：可以自由制作、修改和分享，需要署名、不能商用，改版也要用同样的协议。
+本仓库的原创图纸、模型、照片和文档采用 [AGPL-3.0](LICENSE)。
